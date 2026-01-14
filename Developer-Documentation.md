@@ -18,7 +18,7 @@ If you can see the tests passing, you successfully have the development environm
 ### Running
 * Go inside the project directory
 	* `cd BusShuttleProject` CD into solution
-	* `cd ButShuttle` CD into project
+	* `cd BusShuttle` CD into project
 	* `dotnet run`
 
 ### Development
